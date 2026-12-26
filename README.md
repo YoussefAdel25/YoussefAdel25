@@ -1,31 +1,39 @@
 # Youssef Adel
 
-**Full-Stack Developer · PHP & Laravel · Giza, Egypt**  
-[LinkedIn](https://www.linkedin.com/in/youssef-adel-b4b706234) · [Email](mailto:ayoussef843@gmail.com) · +20 100 437 4112
+**Software Developer · Web Applications · Backend & Integrations**  
+Giza, Egypt · [Portfolio](https://youssefadel25.github.io/) · [LinkedIn](https://www.linkedin.com/in/youssef-adel-b4b706234/) · [Email](mailto:ayoussef843@gmail.com) · +20 100 437 4112
 
-I build web applications across industries, from the first database tables and API endpoints to the screens people use every day. I work on new products and existing codebases, and I enjoy tracking down slow queries and making complex workflows easier to use.
+I build and improve software that connects people, workflows and business systems. My work spans customer-facing applications, internal operations, APIs and database-backed features. I contribute across frontend and backend development, troubleshoot problems and improve the way existing systems work.
 
-I’m open to full-stack and backend roles, as well as project work, in Egypt and internationally.
+I’m open to software development roles and project work across industries, in Egypt and internationally.
 
-## Public projects
+## Selected professional contributions
 
-Each project below links to a specific part of the code you can explore.
+| Project | My contribution |
+| --- | --- |
+| **Al Emran — Commerce & ERP** | Contributed to storefront, administration and dealer workflows, product visibility, search and ERP data integration. |
+| **Duaya — HR & Business Operations** | Developed recruitment features, APIs, approval permissions, reporting and dashboard improvements. |
+| **Elomda — Restaurant Platform** | Contributed to customer ordering, checkout, accounts, reservations and operational administration. |
 
-| Project | What it does | Where to start |
-| --- | --- | --- |
-| [PharmaHub](https://github.com/YoussefAdel25/pharmahub) | Connects customers with suppliers and lets suppliers manage incoming orders. | [Supplier order handling](https://github.com/YoussefAdel25/pharmahub/blob/youssef/app/Http/Controllers/Order/SupplierOrdersController.php) |
-| [School Management](https://github.com/YoussefAdel25/school-management-system) | Manages student records, class promotions and school fees. | [Student fee invoices](https://github.com/YoussefAdel25/school-management-system/blob/master/app/Repository/FeeInvoicesRepository.php) |
-| [Invoice Management](https://github.com/YoussefAdel25/Invoices-Project) | Tracks invoices and filters reports by payment status and date range. | [Report queries](https://github.com/YoussefAdel25/Invoices-Project/blob/master/app/Http/Controllers/InvoicesReportController.php) |
+[Explore the project descriptions →](https://youssefadel25.github.io/#work)
 
-## Problems I’ve worked on
+## Additional project work
 
-- **HR approvals.** I batched repeated role lookups when recalculating leave approvals, keeping each employee’s eligibility check separate.
-- **ERP product search.** I applied the same visibility rules to live Oracle queries and saved catalog data, so dealers see the same permitted products in either mode.
-- **Customer support.** I connected Meta webhooks to queued Laravel jobs and added checks to prevent duplicate replies or automated responses after a human takes over.
+- **Al Emran Social Center** — Meta webhook integration, queued customer-support workflows and human handoff safeguards.
+- **Wakp** — Student and teacher imports, permissions, notifications, reporting and administrative interfaces.
+- **SafeZone** — Candidate, list and project workflows, assignment-based access and archiving.
+- **DietGo** — Point-of-sale and customer workflows, pricing controls, receipts and branch-related validation.
+- **Gaml** — Arabic login interfaces, localized validation and deployment support.
 
-## Tools I use
+These descriptions cover my own contributions. Company source code, internal screens and business data remain private.
 
-**Backend** · PHP, Laravel, REST APIs, queues and scheduled jobs  
-**Data** · MySQL, PostgreSQL, Oracle SQL, indexing and query profiling  
-**Frontend** · Livewire, Blade, JavaScript, HTML, CSS and Bootstrap  
-**Testing and integrations** · Feature tests, browser tests, Meta APIs, Ollama and Qwen
+## Skills & tools
+
+- **Backend & integration** — PHP, Laravel, REST APIs, queues, webhooks, authentication and permissions.
+- **Frontend & tooling** — JavaScript, Alpine.js, Livewire, Blade, Vite, HTML, CSS and Bootstrap.
+- **Data & reliability** — MySQL, PostgreSQL, Oracle SQL, Git, query optimization and automated tests.
+
+## Contact
+
+[ayoussef843@gmail.com](mailto:ayoussef843@gmail.com) · +20 100 437 4112  
+[Download my CV](https://youssefadel25.github.io/Youssef_Adel_CV.pdf)
