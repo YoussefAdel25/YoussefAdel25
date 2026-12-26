@@ -1,39 +1,50 @@
-# Youssef Adel
+<p align="center">
+  <img src="https://youssefadel25.github.io/youssef.jpg" width="150" alt="Youssef Adel">
+</p>
 
-**Software Developer · Web Applications · Backend & Integrations**  
-Giza, Egypt · [Portfolio](https://youssefadel25.github.io/) · [LinkedIn](https://www.linkedin.com/in/youssef-adel-b4b706234/) · [Email](mailto:ayoussef843@gmail.com) · +20 100 437 4112
+<h1 align="center">Youssef Adel</h1>
+<p align="center"><strong>Software Developer</strong><br>Web applications · Frontend & backend · APIs & business systems</p>
+<p align="center">
+  <a href="https://youssefadel25.github.io/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://youssefadel25.github.io/Youssef_Adel_CV.pdf">Download CV</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/youssef-adel-b4b706234/">LinkedIn</a>
+</p>
 
-I build and improve software that connects people, workflows and business systems. My work spans customer-facing applications, internal operations, APIs and database-backed features. I contribute across frontend and backend development, troubleshoot problems and improve the way existing systems work.
+I develop web applications across interfaces, backend logic, databases and external services. I work within team codebases to build features, investigate problems and improve existing systems.
 
-I’m open to software development roles and project work across industries, in Egypt and internationally.
+Based in Giza, Egypt. Open to new products, project work and software development roles in Egypt and internationally.
 
-## Selected professional contributions
+### Projects I’ve contributed to
 
-| Project | My contribution |
+| Project | My work |
 | --- | --- |
-| **Duaya — Business Platform** | Developed backend, API and interface features across HR, recruitment, purchasing, inventory, sales and operational workflows. Worked on tenant, branch and role-based access, reporting, form recovery and tests. |
-| **Wakp — Education Platform** | Contributed to student and parent registration, learning and examination workflows, APIs, payment and meeting integrations, operational reporting and imports. |
-| **Al Emran — Commerce & ERP** | Contributed to storefront, administration and dealer workflows, catalog search, product visibility, commerce integration and automated regression tests. |
+| **Duam · at Duaya** | Forms, approvals and APIs. Role and branch permissions, draft recovery, recruitment, purchasing and inventory features. |
+| **Wakp** | Student and parent registration, enrollment and course access. Payments, online meetings, exams, attendance and reports. |
+| **Al Emran** | Storefront, dealer portal and administration. Product access rules, Oracle queries, cart validation and stock checks that preserve displayed prices. |
+| **Elomda** | Menus, cart, checkout and reservations. Point of sale, kitchen displays, stock tracking and reports. |
+| **SafeZone** | Candidate records, project assignments, document exports and assignment-based access. |
+| **DietGo** | Meal pricing, extras, package sales and point-of-sale receipts. |
+| **Al Emran Social Center** | Meta webhooks, support queues, duplicate-reply safeguards and human handoff. |
+| **Gaml** | Arabic sign-in screens, localized validation and deployment support. |
 
-[Explore the project descriptions →](https://youssefadel25.github.io/#work)
+[See my work in the bilingual portfolio →](https://youssefadel25.github.io/#work)
 
-## Additional project work
+### Technical experience
 
-- **Al Emran Social Center** — Meta webhook integration, queued customer-support workflows and human handoff safeguards.
-- **Elomda** — Ordering, checkout and reservations across the customer website and administration, with point of sale, kitchen displays, inventory and operational reporting.
-- **SafeZone** — Registration, candidate records, list and project workflows, document and spreadsheet exports, permissions, archiving and tests.
-- **DietGo** — Meal and add-on management, pricing, package sales, point-of-sale workflows, customer handling and receipts.
-- **Gaml** — Arabic login interfaces, localized validation and deployment support.
+**Frontend**  
+React · JavaScript · Alpine.js · Livewire · Blade · HTML · CSS · Bootstrap · Vite
 
-These descriptions cover my own contributions. Company source code, internal screens and business data remain private.
+**Backend**  
+PHP · Laravel · REST APIs · Queues · Webhooks · Authentication & permissions
 
-## Skills & tools
+**Data and development**  
+MySQL · PostgreSQL · Oracle SQL · Git · SQL query improvements · Automated tests
 
-- **Backend & integration** — PHP, Laravel, REST APIs, queues, webhooks, authentication and permissions.
-- **Frontend & tooling** — JavaScript, Alpine.js, Livewire, Blade, Vite, HTML, CSS and Bootstrap.
-- **Data & reliability** — MySQL, PostgreSQL, Oracle SQL, Git, query optimization and automated tests.
+I’m open to learning the technologies each project needs.
 
-## Contact
+### Get in touch
 
 [ayoussef843@gmail.com](mailto:ayoussef843@gmail.com) · +20 100 437 4112  
-[Download my CV](https://youssefadel25.github.io/Youssef_Adel_CV.pdf)
+[Portfolio](https://youssefadel25.github.io/) · [LinkedIn](https://www.linkedin.com/in/youssef-adel-b4b706234/)
+
+Project descriptions reflect my contributions within teams. Company code and business data remain private.
