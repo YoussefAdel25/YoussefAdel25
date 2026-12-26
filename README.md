@@ -18,11 +18,11 @@ Based in Giza, Egypt. Open to new products, project work and software developmen
 
 | Project | My work |
 | --- | --- |
-| **Duam · at Duaya** | Forms, approvals and APIs. Role and branch permissions, draft recovery, recruitment, purchasing and inventory features. |
-| **Wakp** | Student and parent registration, enrollment and course access. Payments, online meetings, exams, attendance and reports. |
-| **Al Emran** | Storefront, dealer portal and administration. Product access rules, Oracle queries, cart validation and stock checks that preserve displayed prices. |
-| **Elomda** | Menus, cart, checkout and reservations. Point of sale, kitchen displays, stock tracking and reports. |
-| **SafeZone** | Candidate records, project assignments, document exports and assignment-based access. |
+| **[Duam · at Duaya](https://duam-ai.com/)** | Forms, approvals and APIs. Role and branch permissions, draft recovery, recruitment, purchasing and inventory features. |
+| **[Wakp](https://app.wakp.net/)** | Student and parent registration, enrollment and course access. Payments, online meetings, exams, attendance and reports. |
+| **[Al Emran](https://alemran.net/)** | Storefront, dealer portal and administration. Product access rules, Oracle queries, cart validation and stock checks that preserve displayed prices. |
+| **[Elomda](https://elomda.xyz/)** | Menus, cart, checkout and reservations. Point of sale, kitchen displays, stock tracking and reports. |
+| **[SafeZone](https://staff.safe-zonesa.com/)** | Candidate records, project assignments, document exports and assignment-based access. |
 | **DietGo** | Meal pricing, extras, package sales and point-of-sale receipts. |
 | **Al Emran Social Center** | Meta webhooks, support queues, duplicate-reply safeguards and human handoff. |
 | **Gaml** | Arabic sign-in screens, localized validation and deployment support. |
