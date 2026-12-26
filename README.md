@@ -23,7 +23,7 @@ Based in Giza, Egypt. Open to new products, project work and software developmen
 | **[Al Emran](https://alemran.net/)** | Storefront, dealer portal and administration. Product access rules, Oracle queries, cart validation and stock checks that preserve displayed prices. |
 | **[Elomda](https://elomda.xyz/)** | Menus, cart, checkout and reservations. Point of sale, kitchen displays, stock tracking and reports. |
 | **[SafeZone](https://staff.safe-zonesa.com/)** | Candidate records, project assignments, document exports and assignment-based access. |
-| **DietGo** | Meal pricing, extras, package sales and point-of-sale receipts. |
+| **[DietGo](https://dietgo-food.com/)** | Meal pricing, extras, package sales and point-of-sale receipts. |
 | **Al Emran Social Center** | Meta webhooks, support queues, duplicate-reply safeguards and human handoff. |
 | **Gaml** | Arabic sign-in screens, localized validation and deployment support. |
 
