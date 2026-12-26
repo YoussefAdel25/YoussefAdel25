@@ -11,18 +11,18 @@ I’m open to software development roles and project work across industries, in 
 
 | Project | My contribution |
 | --- | --- |
-| **Al Emran — Commerce & ERP** | Contributed to storefront, administration and dealer workflows, product visibility, search and ERP data integration. |
-| **Duaya — HR & Business Operations** | Developed recruitment features, APIs, approval permissions, reporting and dashboard improvements. |
-| **Elomda — Restaurant Platform** | Contributed to customer ordering, checkout, accounts, reservations and operational administration. |
+| **Duaya — Business Platform** | Developed backend, API and interface features across HR, recruitment, purchasing, inventory, sales and operational workflows. Worked on tenant, branch and role-based access, reporting, form recovery and tests. |
+| **Wakp — Education Platform** | Contributed to student and parent registration, learning and examination workflows, APIs, payment and meeting integrations, operational reporting and imports. |
+| **Al Emran — Commerce & ERP** | Contributed to storefront, administration and dealer workflows, catalog search, product visibility, commerce integration and automated regression tests. |
 
 [Explore the project descriptions →](https://youssefadel25.github.io/#work)
 
 ## Additional project work
 
 - **Al Emran Social Center** — Meta webhook integration, queued customer-support workflows and human handoff safeguards.
-- **Wakp** — Student and teacher imports, permissions, notifications, reporting and administrative interfaces.
-- **SafeZone** — Candidate, list and project workflows, assignment-based access and archiving.
-- **DietGo** — Point-of-sale and customer workflows, pricing controls, receipts and branch-related validation.
+- **Elomda** — Ordering, checkout and reservations across the customer website and administration, with point of sale, kitchen displays, inventory and operational reporting.
+- **SafeZone** — Registration, candidate records, list and project workflows, document and spreadsheet exports, permissions, archiving and tests.
+- **DietGo** — Meal and add-on management, pricing, package sales, point-of-sale workflows, customer handling and receipts.
 - **Gaml** — Arabic login interfaces, localized validation and deployment support.
 
 These descriptions cover my own contributions. Company source code, internal screens and business data remain private.
