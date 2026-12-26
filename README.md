@@ -3,7 +3,9 @@
 **Full-Stack Developer · PHP & Laravel · Giza, Egypt**  
 [LinkedIn](https://www.linkedin.com/in/youssef-adel-b4b706234) · [Email](mailto:ayoussef843@gmail.com) · +20 100 437 4112
 
-I build web applications for people who manage orders, inventory and payroll. I work across Laravel APIs, SQL queries and Livewire interfaces, with a particular interest in how applications handle slow queries, interrupted requests and changes to user permissions.
+I build web applications across industries, from the first database tables and API endpoints to the screens people use every day. I work on new products and existing codebases, and I enjoy tracking down slow queries and making complex workflows easier to use.
+
+I’m open to full-stack and backend roles, as well as project work, in Egypt and internationally.
 
 ## Public projects
 
